@@ -1,7 +1,87 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src blob:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"><title>Underground Cinemas · The weekly archive</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#141411;color:#f6efdb;font:16px/1.5 system-ui}main{max-width:1510px;margin:auto;padding:3vw 5vw}header{border-top:5px solid #ff643d;padding-top:14px}small,.tag,label,summary{font:12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#d4ccb7}.tag,a{color:#ff8964}h1{font:normal clamp(40px,7vw,107px)/1 Georgia;letter-spacing:-.06em;margin:20px 0 32px}h1 i{color:#ff734c}form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}label{display:grid;gap:6px;max-width:100%}label:first-child{flex:1 1 270px}input,select,button{font:inherit;color:inherit;cursor:pointer;background:#23231f;border:1px solid #514f46;border-radius:4px;padding:12px}input,select{font:16px system-ui;min-width:0;color:#fff;max-width:100%}input{cursor:text}button:hover,button:focus-visible,select:hover{border-color:#ff774c}#stats{margin:22px 0;border-bottom:1px solid #514f46;padding-bottom:14px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(264px,100%),1fr));gap:26px 18px}.card{padding:0 0 15px;text-align:left;background:none;display:flex;flex-direction:column;border:0;border-bottom:1px solid #48463e;border-radius:0}.card:hover h2{color:#ff8964}.card img,.frame{width:100%;aspect-ratio:1.75;object-fit:cover;background:#272620;margin-bottom:12px}.frame{display:grid;place-items:center;font:italic 45px Georgia;color:#b9ae91}h2{font:normal 26px/1.1 Georgia;margin:8px 0;overflow-wrap:anywhere}dialog{background:#1b1b18;color:inherit;width:min(790px,96%);max-height:92vh;padding:0 5%;border:1px solid #656153;overflow-wrap:anywhere}dialog::backdrop{background:#000c}dialog img{max-width:100%;max-height:55vh;display:block;margin:20px auto}nav{position:sticky;top:0;background:#1b1b18;padding:12px 0;display:flex;gap:8px;align-items:center;justify-content:space-between}article{font:20px/1.55 Georgia;white-space:pre-line;padding-bottom:40px}dialog h2{font-size:38px}#more{margin:26px auto}mark{background:#ff986e;color:#191811}footer{margin-top:42px;font-size:13px;color:#aca999}p{overflow-wrap:anywhere}
+*{box-sizing:border-box}
+body{margin:0;background:#141411;color:#f6efdb;font:1rem/1.5 Arial,sans-serif}
+main{max-width:1510px;margin:auto;padding:3vw 5vw}
+header{border-top:5px solid #ff643d;padding-top:14px}
+small,.tag,label,summary{font:12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#d4ccb7}
+.tag,a{color:#ff8964}
+h1{font:normal clamp(40px,7vw,107px)/1 Georgia;letter-spacing:-.06em;margin:20px 0 32px}
+h1 i{color:#ff734c}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{display:grid;gap:6px;max-width:100%}
+input,select,button{font:inherit;color:inherit;cursor:pointer;background:#23231f;border:1px solid #514f46;border-radius:4px;padding:12px}
+input,select{font:1rem Arial,sans-serif;min-width:0;color:#fff;max-width:100%}
+input{cursor:text}
+button:hover,button:focus-visible,select:hover{border-color:#ff774c}
+#stats{margin:22px 0;border-bottom:1px solid #514f46;padding-bottom:14px}
+#grid{display:grid;}
+.card{text-align:left;background:none;display:flex;flex-direction:column;border:0;border-radius:0}
+.card:hover h2{color:#ff8964}
+.card img,.frame{width:100%;aspect-ratio:1.75;object-fit:cover;background:#272620;margin-bottom:12px}
+.frame{display:grid;place-items:center;font:italic 45px Georgia;color:#b9ae91}
+h2{font:normal 26px/1.1 Georgia;margin:8px 0;overflow-wrap:anywhere}
+dialog{background:#1b1b18;color:inherit;width:min(790px,96%);max-height:92vh;padding:0 5%;border:1px solid #656153;overflow-wrap:anywhere}
+dialog::backdrop{background:#000c}
+dialog img{max-width:100%;max-height:55vh;display:block;margin:20px auto}
+nav{top:0;background:#1b1b18;padding:12px 0}
+article{font:20px/1.55 Georgia;white-space:pre-line;padding-bottom:40px}
+#more{margin:26px auto}
+mark{background:#ff986e;color:#191811}
+footer{margin-top:42px;font-size:13px;color:#aca999}
+p{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+:root{--space:clamp(.65rem,min(3vw,2.4vh),1.25rem);--bar:5rem;scroll-padding-top:calc(var(--bar) + 1rem)}
+body{overflow-wrap:anywhere}
+main{padding-inline:clamp(.65rem,4vw,4rem)}
+input,select,button,nav a,.story a{min-height:2.75rem;line-height:1.35;min-width:0;max-width:100%;padding:.65rem .8rem}
+input,select,button{font-size:1rem}
+button:not(.card),nav a,.story a{display:grid;place-items:center;text-align:center}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ff8964;outline-offset:2px}
+#lock{margin:1rem 0 1rem auto}
+#filters{position:sticky;top:0;z-index:2;background:#141411;display:flex;flex-wrap:wrap;gap:var(--space);padding-block:var(--space);border-bottom:1px solid #514f46}
+#filters input{flex:1 1 9rem;width:100%;min-height:3rem}
+#toggle{flex:0 1 auto;min-height:3rem;background:#ff8964;color:#141411;font-weight:bold}
+#options{flex:1 0 100%;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));align-items:end;gap:var(--space);max-height:48dvh;overflow:auto;padding:.35rem}
+#options label,#options select{width:100%;min-width:0}
+#options label:has(output:not([hidden])){position:relative}
+#options label:has(output:not([hidden])) select{position:absolute;bottom:0;inset-inline:0;height:calc(100% - 1.65rem);opacity:0}
+#options label:focus-within output{outline:2px solid #ff8964}
+#options output:not([hidden]){display:block;min-height:2.75rem;background:#23231f;border:1px solid #514f46;border-radius:4px;padding:.65rem .8rem}
+#options output:not([hidden])::after{content:" ▾"}
+#options output{font:1rem/1.4 Arial,sans-serif;text-transform:none;letter-spacing:normal}
+#stats{margin:var(--space) 0}
+#grid{gap:var(--space);grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr))}
+.entry{min-width:0;display:grid;grid-template-rows:1fr;border-bottom:1px solid #48463e}
+.card{width:100%;border:0;padding:var(--space);gap:var(--space);justify-content:space-evenly;align-items:stretch}
+.card>*{margin:0;min-width:0;max-width:100%}
+.card img,.frame{margin:0}
+.card small,.card span,.card h2,.story article,.story p,.story h2,#stats,#filters span{display:block;min-height:var(--measured,0);overflow-wrap:break-word}
+.card h2{font-size:1.65rem;line-height:1.16}
+.card small,.tag,label{font-size:.8125rem}
+.card small:last-child{color:#c6bea8}
+.entry.open{grid-column:1/-1;background:#201f1b;border-block:2px solid #ff8964;grid-template-rows:auto auto}
+.open .card{max-width:48rem;margin:auto;gap:.55rem}
+.open .card h2{font-size:clamp(2rem,min(6vw,7vh),3.25rem);color:#ff8964}
+.open .card img{max-height:42vh;object-fit:contain}
+.open .frame{display:none}
+.story{width:100%;max-width:48rem;padding:0 var(--space) var(--space);margin:auto;min-width:0;display:grid;gap:var(--space);grid-template-columns:minmax(0,1fr)}
+.story p,.story article{margin:0;padding:0}
+article{white-space:pre-wrap;font-size:clamp(1.15rem,min(3vw,3vh),1.4rem)}
+.actions,nav{display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;gap:var(--space)}
+.actions>*{flex:1 1 8rem}
+dialog h2{font-size:2rem}
+nav{position:static}
+#filters{scroll-margin:0}
+#options{overscroll-behavior:contain}
+@media(min-width:48rem){nav{position:sticky}}
+@media(max-height:28rem){#filters{padding-block:.35rem;gap:.35rem}
+#options{max-height:42dvh}}
+@media(max-width:30rem){#gate h1{font-size:clamp(2rem,11vw,3rem)}
+#gate form,#gate>div,#gate label{min-width:0}
+#gate input{width:100%}
+#gate{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
 #gate{max-width:1120px;width:90%;margin:7vh auto;border-block:1px solid #867c63;min-height:80vh;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:4vw}
@@ -15,10 +95,20 @@
 <p>Jeffrey Babcock’s weekly programs, film notes and stills.</p>
 <form id="enter"><label>Archive password<input required id="password" type="password" autocomplete="current-password" spellcheck="false"></label><button id="submit">Unlock archive →</button></form>
 <p id="status" role="status">Your browser decrypts the collection on this device.</p></div><div id="reel" aria-hidden="true"></div></section>
-<main hidden id="catalog"><button id="lock" style="float:right;margin:16px 0">Lock archive</button><header><span class="tag">Amsterdam &nbsp; / &nbsp; Jeffrey Babcock</span><h1>Underground <i>Cinemas</i></h1></header>
-<form id="filters"><label>Search<input type="search" id="q" placeholder="Title, actor, director or phrase…" autocomplete="off"></label>
-<label id="viewLabel">Browse<select id="view"><option>Listings</option><option>Issues</option></select></label>
-<label>Language<select id="lang"></select></label><label>Genre<select id="genre"></select></label><label>Film year<select id="year"></select></label><label>Issue year<select id="issue"></select></label><button type="reset">Reset</button></form>
+<main hidden id="catalog"><button id="lock">Lock archive</button><header><span class="tag">Amsterdam &nbsp; / &nbsp; Jeffrey Babcock</span><h1>Underground <i>Cinemas</i></h1></header>
+<form id="filters" role="search">
+<input type="search" id="q" aria-label="Search films and issues" placeholder="Search" autocomplete="off">
+<button type="button" id="toggle" aria-expanded="false" aria-controls="options">Filters</button>
+<div id="options" hidden>
+<label><span>Sort by</span><select id="sort"><option value="">Best match</option><option value="az">Title A–Z</option><option value="za">Title Z–A</option><option value="new">Newest film</option><option value="old">Oldest film</option></select></label>
+<label><span>First letter</span><select id="letter"><option value="">All</option></select></label>
+<label><span>Film year</span><select id="year"></select></label>
+<label id="viewLabel"><span>Browse</span><select id="view"><option>Listings</option><option>Issues</option></select></label>
+<label><span>Language</span><select id="lang"></select></label>
+<label><span>Genre</span><select id="genre"></select></label>
+<label><span>Issue year</span><select id="issue"></select></label>
+<button type="reset">Reset</button><button type="button" id="done">Done</button>
+</div></form>
 <div id="stats" class="tag" aria-live="polite"></div><section id="grid"></section><button id="more">Show more ↓</button><footer id="note"></footer></main>
-<dialog id="reader"><nav><button id="back">← Results</button><button id="original">Full issue</button></nav><section id="detail"></section></dialog>
+<dialog id="reader" aria-label="Full issue"><nav><button id="back">← Back</button><button id="original">Full issue</button></nav><section id="detail"></section></dialog>
 <script src="app.js"></script></html>
