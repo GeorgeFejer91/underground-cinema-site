@@ -27,7 +27,6 @@ dialog::backdrop{background:#000c}
 dialog img{max-width:100%;max-height:55vh;display:block;margin:20px auto}
 nav{top:0;background:#1b1b18;padding:12px 0}
 article{font:20px/1.55 Georgia;white-space:pre-line;padding-bottom:40px}
-#more{margin:26px auto}
 mark{background:#ff986e;color:#191811}
 footer{margin-top:42px;font-size:13px;color:#aca999}
 p{overflow-wrap:anywhere}
@@ -103,12 +102,12 @@ nav{position:static}
 <label><span>Sort by</span><select id="sort"><option value="">Best match</option><option value="az">Title A–Z</option><option value="za">Title Z–A</option><option value="new">Newest film</option><option value="old">Oldest film</option></select></label>
 <label><span>First letter</span><select id="letter"><option value="">All</option></select></label>
 <label><span>Film year</span><select id="year"></select></label>
-<label id="viewLabel"><span>Browse</span><select id="view"><option>Listings</option><option>Issues</option></select></label>
+<label id="viewLabel"><span>Browse</span><select id="view"><option>Films</option><option>Issues</option></select></label>
 <label><span>Language</span><select id="lang"></select></label>
 <label><span>Genre</span><select id="genre"></select></label>
 <label><span>Issue year</span><select id="issue"></select></label>
 <button type="reset">Reset</button><button type="button" id="done">Done</button>
 </div></form>
-<div id="stats" class="tag" aria-live="polite"></div><section id="grid"></section><button id="more">Show more ↓</button><footer id="note"></footer></main>
+<div id="stats" class="tag" aria-live="polite"></div><section id="grid"></section><footer id="note"></footer></main>
 <dialog id="reader" aria-label="Full issue"><nav><button id="back">← Back</button><button id="original">Full issue</button></nav><section id="detail"></section></dialog>
 <script src="app.js"></script></html>
